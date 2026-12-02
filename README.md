@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/gslsethu/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1025-divisor-game](https://github.com/gslsethu/Leetcode/tree/master/1025-divisor-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gslsethu/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1518-water-bottles](https://github.com/gslsethu/Leetcode/tree/master/1518-water-bottles) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/gslsethu/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2235-add-two-integers](https://github.com/gslsethu/Leetcode/tree/master/2235-add-two-integers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/gslsethu/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/gslsethu/Leetcode/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/gslsethu/Leetcode/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/gslsethu/Leetcode/tree/master/0735-asteroid-collision) |
+| [1518-water-bottles](https://github.com/gslsethu/Leetcode/tree/master/1518-water-bottles) |
 ## Bit Manipulation
 |  |
 | ------- |
