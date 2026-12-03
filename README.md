@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/gslsethu/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1854-maximum-population-year](https://github.com/gslsethu/Leetcode/tree/master/1854-maximum-population-year) |
 | [2094-finding-3-digit-even-numbers](https://github.com/gslsethu/Leetcode/tree/master/2094-finding-3-digit-even-numbers) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/gslsethu/Leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/gslsethu/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Binary Search
 |  |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/gslsethu/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/gslsethu/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1143-longest-common-subsequence](https://github.com/gslsethu/Leetcode/tree/master/1143-longest-common-subsequence) |
+| [2446-determine-if-two-events-have-conflict](https://github.com/gslsethu/Leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 ## String Matching
 |  |
 | ------- |
